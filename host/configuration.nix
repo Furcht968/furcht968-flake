@@ -98,6 +98,8 @@ in {
     LC_TIME = "ja_JP.UTF-8";
   };
 
+  services.bootvine.enable = true;
+
   # Enable CUPS to print documents.
   services.printing.enable = true;
 
