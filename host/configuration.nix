@@ -17,7 +17,10 @@ in {
   boot.supportedFilesystems = ["ntfs"];
 
   boot.loader = {
-    systemd-boot.enable = true;
+    systemd-boot = {
+      enable = true;
+      consoleMode = "max";
+    };
     grub.enable = false;
     refind.enable = false;
     efi.canTouchEfiVariables = true;
